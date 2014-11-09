@@ -15,6 +15,7 @@ A savoir que les seuls éléments implémentés sur la version originale du prog
 * Texte
 * Image
 * CheckBox
+
 Les textes et images sont insérés dans le champ _Texte_ et la CheckBox dans _Case à cocher_. Vous aurez aussi besoin du bouton _(Dés)activer le mode ébauches_ lorsque vous ouvrez un template déjà existant.
 
 Le principe est le même pour tous les éléments, vous sélectionnez l'outil voulut et le placez sur la page. Faites ensuite un clic-droit dessus et allez dans _Contrôle..._. Une fenêtre s'ouvre avec tous les réglages qui seront appliqués au contenu de ce champ une fois rempli. 
