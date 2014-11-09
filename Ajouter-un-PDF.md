@@ -45,6 +45,7 @@ monObjetTextMap.put("prenom", monObjet.getPrenom());
 Le générateur est la classe de type _MonObjetPdfGenerator_ qui implémente _AbstractPdfGenerator_. Elle insère votre modèle dans le template avec la méthode _createPdf(fileOut, modele)_ appelée dans le constructeur après avoir récupéré les 3 HashMaps.
 
 
+# Pour finir
 Il ne vous reste plus qu'à mettre dans la classe MonObjet les méthodes de l'interface _ModelCreatorInterface_. Appelez ensuite _createPdf()_ pour générer votre PDF que vous trouverez dans le dossier _pdf_ du programme.
 
 public MonObjetPdfModel createModel(){
