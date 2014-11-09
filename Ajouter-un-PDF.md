@@ -48,11 +48,11 @@ Le générateur est la classe de type _MonObjetPdfGenerator_ qui implémente _Ab
 # Pour finir
 Il ne vous reste plus qu'à mettre dans la classe MonObjet les méthodes de l'interface _ModelCreatorInterface_. Appelez ensuite _createPdf()_ pour générer votre PDF que vous trouverez dans le dossier _pdf_ du programme.
 
-public MonObjetPdfModel createModel(){
-	return new MonObjetPdfModel(this);
-}
+    public MonObjetPdfModel createModel(){
+	    return new MonObjetPdfModel(this);
+    }
 	
-public void createPdf(){
-	MonObjetPdfModel model = createModel();
-	new MonObjetPdfGenerator(model);
-}
+    public void createPdf(){
+	    MonObjetPdfModel model = createModel();
+	    new MonObjetPdfGenerator(model);
+    }
