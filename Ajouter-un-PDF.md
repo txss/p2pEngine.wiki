@@ -29,9 +29,9 @@ Une fois votre template fini enregistrez le pour pouvoir le modifier par la suit
 # Ajouter un modèle
 Le modèle est une classe de type _MonObjetPdfModel_ de _model.pdf_ qui implémente _AbstractPdfModel_ que vous allez devoir créer.
 Cette classe doit contenir 3 HashMap dans la version originale:
-*     HashMap<String,String> monObjetTextMap => Texte
-*     HashMap<String,Boolean> monObjetBoolMap => CheckBox
-*     HashMap<String,String> monObjetImageMap => Image
+*      HashMap<String,String> monObjetTextMap => Texte
+*      HashMap<String,Boolean> monObjetBoolMap => CheckBox
+*      HashMap<String,String> monObjetImageMap => Image
 
 Vous devez remplir ces Maps en fonction du contenu du champ que vous leur donnez.
 Il y a deux champ obligatoires à remplir dans la HashMap texte:
@@ -39,7 +39,7 @@ Il y a deux champ obligatoires à remplir dans la HashMap texte:
 * fileOut : le nom du fichier PDF de sortie (sans l'extension)
 
 Il faut ensuite remplir les HashMaps avec comme Clé le nom du champ et en Valeur son contenu.
-     monObjetTextMap.put("prenom", monObjet.getPrenom());
+      monObjetTextMap.put("prenom", monObjet.getPrenom());
 
 # Ajouter le générateur
 Le générateur est la classe de type _MonObjetPdfGenerator_ qui implémente _AbstractPdfGenerator_. Elle insère votre modèle dans le template avec la méthode _createPdf(fileOut, modele)_ appelée dans le constructeur après avoir récupéré les 3 HashMaps.
