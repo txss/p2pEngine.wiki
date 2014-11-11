@@ -1,6 +1,3 @@
-# Présentation
-***
-P2P Engine est un logiciel de peer to peer permettant d'échanger des objets via des recherches des annonces.
 
 # Installation et Utilisation
 ***
