@@ -1,5 +1,13 @@
 # Les Users
-
+Un user est caractérisé par : 
+* nom
+* numéro de telephone
+* adresse mail
+* login
+* prenom
+* adresse
+* ses annonces
+* password
 
 # Comment créer un User recherchable sur le réseau
 Il faut pour cela étendre la classe AbstractAdvertisable. Toutes les méthodes sont à implémenter (getAdvertisement(), getMoyenneNotes(), addNote(), ...).
