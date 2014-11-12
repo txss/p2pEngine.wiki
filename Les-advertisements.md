@@ -1,0 +1,34 @@
+# Les advertisements
+
+Actuellement, tout ce que nous voulons partager sur le réseau, notamment tout ce qui doit être trouvable via une recherche, doit se faire par le biais des advertisements.
+
+![Advertisements classes](http://image.noelshack.com/fichiers/2014/46/1415799856-adv.png)
+
+# Comment crée une classe recherchable sur le réseau
+
+Il faut pour cela étendre la classe AbstractAdvertisable.
+La seul méthode a implémenter sera getAdvertisement().
+
+Une fois cela fait, vous pouvez publier, supprimer, ou mettre a jour via les methode publish, flush, et update.
+
+La méthode getAdvertisement doit retourner un Advertisement. Un advertisement représente la classe sur le réseau.
+
+# Créer un advertisement
+Une fois que vous avez un objet Advertisable, celui-ci doit être capable de donner un objet Advertisement via la méthode getAvertisement.
+
+Il existe une classe AbstractAdvertisement à étendre, qui permet de créer de nouveaux advertisements simplement.
+
+Il y a 4 méthodes à implémenter :
+- protected void setKeys()
+Permet de définir les champs de l'advertisement (par exemple titre, description, date). Pour cela vous pouvez utiliser la méthode addKey(). Elle rajoute une nouvelle clé, indexée ou non.
+
+- public ID getID()
+cette methode est nécessaire pour jxta, mais il n'y as pas besoin, dans l'immédiat, de l'implémenter (return null)
+
+- public String getAdvType()
+Retourne le nom de l'advertisement. Cette méthode est nécessaire pour JXTA, afin que la lib sache quel objet instancié quand elle recçoit un advertisement. Vous pouvez par exemple retourner le nom de l'objet (MonObjet.class.getName())
+
+- public T toClass() 
+Cette méthode retourne un objet correspondant à l'advertisement. Le but est d'instancier un nouvelle objet à partir des information disponible grave à getValue(), qui permet e récuperer la valeur des clés.
+
+
