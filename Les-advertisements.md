@@ -4,7 +4,7 @@ Actuellement, tout ce que nous voulons partager sur le réseau, notamment tout c
 
 ![Advertisements classes](http://image.noelshack.com/fichiers/2014/46/1415799856-adv.png)
 
-# Comment crée une classe recherchable sur le réseau
+# Comment créer une classe recherchable sur le réseau
 
 Il faut pour cela étendre la classe AbstractAdvertisable.
 La seul méthode a implémenter sera getAdvertisement().
