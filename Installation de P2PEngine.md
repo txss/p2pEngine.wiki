@@ -4,8 +4,9 @@
 Le client doit pouvoir trouver le réseau P2P existant et avoir la possibilité de régler son pare-feu
 
 # Installation
-* Installation: Archive auto-extractible qui assure de la présence de Java sur la machine
-* Une fois installé, simple éxécutable. Doit avoir les droits nécessaire pour l'utilisation du réseau (Pare-feu, routeur?)
+* Installation: Un .jar executable est fourni, il n'y as pas besoin d'installation.
+* Simple éxécutable. Doit avoir les droits nécessaire pour l'utilisation du réseau (Pare-feu, routeur?)
+* Si le client doit être visible à l'exterieur du réseau, rediriger le port 9701 sur votre machine.
 * Le client agit aussi comme serveur ("servant"). Possibilité de laisser le logiciel en arrière-plan
 
 # Fermeture du logiciel
