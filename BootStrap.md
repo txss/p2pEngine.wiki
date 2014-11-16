@@ -5,9 +5,13 @@ Le programme à déjà été configurer pour ça (mise en place de l'adresse ip 
 
 #Le bootStrap
 La première solution est de garder sur une page web(par exemple) une liste de rendez vous. Le format serait donc une adresse ip par ligne : 
+
 tcp://123.123.123.123:1234
+
 tcp://XXX.XXX.XXX.XXX:XXXX
+
 tcp://XXX.XXX.XXX.XXX:XXXX
+
 ...
 
 Une classe est présente dans le logiciel (la classe bootstrap) et permet à partir d'une url de faire ledit bootstrap.  L'interet du bootstrat est que cela simplifie la mise en place sur internet (plus de problème de nat ou de firewall tant que les client du bootstrap sont visibles)
