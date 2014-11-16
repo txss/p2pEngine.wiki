@@ -31,4 +31,10 @@ Retourne le nom de l'advertisement. Cette méthode est nécessaire pour JXTA, af
 - public T toClass() 
 Cette méthode retourne un objet correspondant à l'advertisement. Le but est d'instancier un nouvelle objet à partir des information disponible grave à getValue(), qui permet e récuperer la valeur des clés.
 
+#Enregister l'advertisement auprès de JXTA
+Créer un nouvel advertisement ne suffit pas, il faut ensuite l'enregistrer auprès de JXTA pour qu'il en ait connaissance. En effet lorsqu'il reçoit un advertisement, il va regarder son type (son nom formel, par exemple "ObjetAdvertisement" et il doit donc savoir quel classe instancier pour lui fournir le document xml.
+
+Pour cela un objet AdvertisementInstanciator existe, il suffit de lui donner notre classe en argument (MonAdvertisement.class) et l'objet se chargera de créer un instanciator. Il suffit ensuite d'enregistrer cet instanciator auprès de JXTA, comme dans la fonction register() présente dans ObjetAdvertisement et UserAdvertisement.
+
+
 
