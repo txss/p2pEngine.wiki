@@ -19,6 +19,9 @@ Une classe est présente dans le logiciel (la classe bootstrap) et permet à par
 #Manuellement
 Si vous on veut se passer d'une page qui recense quelques point de rendez vous, il faut ajouter manuellement
 des adresses. 
+Pour l'instant lorque l'on lance le logiciel, notre adresse publique ainsi que le port utilisé s'affichent dans la console; c'est les informations donner aux autres. 
+
+Les port 9000 à 9100 doivent être redirigés sur votre machine.
 
 #Les rendez vous ou les relays
 Ces adresses doivent donc pointer sur une machine possèdant soit une instance du logiciel, soit un simple client JXTA en mode rendez vous ou relays.
