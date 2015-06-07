@@ -38,6 +38,7 @@ Les différentes classes stockant les données sont les classes suivante :
 * Item pour stocker les informations sur les objets
 * Favorites pour stocker les favoris de recherche d'objet
 * Deal pour stocker les contrats (états possibles : _draft_, _signed_, _to sign_ ou _waiting_)
+
 ### 2.2. Manager
 La classe Manager qui contient des instances des classes User, Item,
 Message et Conversation. Ces différentes classes stockent respectivement les informations des
