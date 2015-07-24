@@ -49,11 +49,18 @@ Les interlocuteurs communique ensuite avec les ManagerBridge qui sert de pont en
 Les requêtes sont envoyé sous la forme d'objet JSON, elles doivent toujours contenir le nom de la requête et un contenu qui lui même peut contenir toutes les informations nécessaires au traitement ou ne rien contenir du tout. Les réponses sont construites exactement de la même manière.
 
 _exemple :_
+
     data = {
+
      	query:"loadItem",
+
      	content:{
+
      		itemKey:"1557846-35431-343861-3138-413131",
+
      		owner:"Eldoran"
+
      	}
+
      }
 
