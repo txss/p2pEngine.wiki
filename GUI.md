@@ -74,3 +74,12 @@ En cliquant sur le bouton Registration, on accède à un formulaire d'inscriptio
 Il faudra se connecter au moins une fois pour compléter l'inscription. Lors de la déconnexion, le compte actuel est enregistrer sur le disque dur. Ce qui signifie que même hors connexion (en restant sur la même machine) on peut travailler sur son compte, ajouter des objets, … Ces modifications ne seront prise en compte que lors de la prochaine connexion.
 ## Connexion :
 Pour se connecter à l'application (avec ou sans une connexion au réseau), il suffit de rentrer l'identifiant et le mot de passe renseigné lors de l'inscription. Si le mot de passe est erroné ou si le compte utilisateur n'est pas trouvé, un message apparaîtra (vérifier alors que vous vous êtes correctement inscrit et que le réseau est disponible).
+## My objects :
+La première page qui s'agit après la connexion est le gestionnaire des objets permettant de voir la liste des objets que l'on a déjà proposé à l'échange (en demande ou en offre).
+
+En cliquant sur le bouton d'ajout d'objet, un formulaire d'ajout d'objet permet d'enregistrer des objets supplémentaires dans l'application.
+
+En cliquant sur un objet existant déjà, on fait apparaître le formulaire d'édition de l'objet.
+
+
+Dans les formulaire d'ajout et de modification, on a la possibilité d'ajouter une image (qui sera convertie au format base64) ou de prendre une photo via la webcam (photo qui sera convertie au format base64).
