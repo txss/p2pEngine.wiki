@@ -1,4 +1,4 @@
-# GUI
+# Fonctionnement GUI
 La partie graphique est en Java et Javascript (Jquery).
 Il n'y a qu'une seule page html pour la GUI, ce choix permet de n'avoir rien de codé en dur. Tout ce qui s'affichera est généré par du Javascript. Le choix a été fait de mettre en place des objets JSON pour décrire le contenu des divers modules qui s'afficheront.
 
@@ -62,3 +62,16 @@ _exemple :_
 
      }
 
+***
+
+# Utilisation de la GUI
+## Premier pas :
+Lors de la première utilisation, après lancement de l'application, un onglet s'ouvre dans le navigateur par défaut proposant de se logger à l'application. Cette première page propose aussi de s'inscrire ou de régler les préférence de bootstrap (Bootstrap Settings).
+## Bootstrap Setting :
+Si on souhaite se connecter à d'autres utilisateurs sur un réseau local, il n'est pas utile d'utiliser le bouton Bootstrap Settings. Si par contre on souhaite rejoindre un réseau extérieur, il faut forcément passé par le réglage du bootstrap. Pour cela, il faut que l'un des utilisateurs présent sur le réseau est invité le nouveau utilisateur qui doit copier/coller la liste des ip (protocole TCP) qu'il a reçu par mail et valider. Il faut ensuite relancer l'application pour qu'elle puisse appliquer le bootstrap.
+## Inscription :
+En cliquant sur le bouton Registration, on accède à un formulaire d'inscription, il suffit de compléter les champs et de valider. L'interface affiche le message suivant :
+« Account created locally. You must log in at least once to complete registration. »
+Il faudra se connecter au moins une fois pour compléter l'inscription. Lors de la déconnexion, le compte actuel est enregistrer sur le disque dur. Ce qui signifie que même hors connexion (en restant sur la même machine) on peut travailler sur son compte, ajouter des objets, … Ces modifications ne seront prise en compte que lors de la prochaine connexion.
+## Connexion :
+Pour se connecter à l'application (avec ou sans une connexion au réseau), il suffit de rentrer l'identifiant et le mot de passe renseigné lors de l'inscription. Si le mot de passe est erroné ou si le compte utilisateur n'est pas trouvé, un message apparaîtra (vérifier alors que vous vous êtes correctement inscrit et que le réseau est disponible).
