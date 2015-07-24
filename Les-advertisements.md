@@ -25,3 +25,11 @@ N'oubliez pas d'implémenter tout les constructeurs, même si cela peut paraitre
     }
 
 A chaque fois regardez tout les constructeurs de AbstractAdvertisement et reportez les sur votre nouvelle classe.
+
+Il reste maintenant plusieurs méthodes à implémenter (Référez vous à la documentation pour plus de détails):
+- `getSimpleName()`
+- `getAdvertisementName()`
+- `setKeys()`
+- `putValues̀
+- `handleElement(Element e)`
+
