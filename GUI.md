@@ -1,6 +1,5 @@
-
-***
 # GUI
+![](https://github.com/pja35/p2pEngine/blob/master/build/img/sxpLogo.png)
 La partie graphique est en Java et Javascript (Jquery).
 Il n'y a qu'une seule page html pour la GUI, ce choix permet de n'avoir rien de codé en dur. Tout ce qui s'affichera est généré par du Javascript. Le choix a été fait de mettre en place des objets JSON pour décrire le contenu des divers modules qui s'afficheront.
 
