@@ -8,9 +8,7 @@ _exemple :_
 `PageBonjour =`
 
 `              {element:"div", attributes:{}, inside:[`
-
 `              {element:"h1", attributes:{}, inside:[`
-
 `                     {element:"text", value:"Page bonjour"},`
 
 `              ]},`
