@@ -4,7 +4,7 @@ Il n'y a qu'une seule page html pour la GUI, ce choix permet de n'avoir rien de 
 
 _exemple :_
 `PageBonjour =`
-`	{element:"div", attributes:{}, inside:[`
+`\	{element:"div", attributes:{}, inside:[`
 `		{element:"h1", attributes:{}, inside:[`
 `			{element:"text", value:"Page bonjour"},`
 `		]},`
