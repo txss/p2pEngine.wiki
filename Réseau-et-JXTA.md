@@ -23,5 +23,6 @@ A savoir qu'il faut configurer son PC ainsi que son routeur si l'on souhaite que
 Les groupes sont des sortes d'espace de noms. On ne peut trouver que les objets de son groupe, et seulement ceux là (pas ceux du groupe parent ou d'un sous groupe). Cela permet de créer différents groupes (différente communautés, intérêts) et sous groupes (un groupe pour chaque type de ressources, objets, utilisateurs, messages …) 
 
 Mettre en place un groupe peut se reveler plutot fastidieux, c'est pour cela que nous avons créé une methode `NetworkInterface.addGroup(String name)`. Une fois la méthode appelée on peut retrouver le groupe avec `NetworkInterface.getGroup(String name)`. Généralement, nous avons un groupe par classe que nous souhaitons pouvoir partager sur le réseau. Par exemple le groupe pour les objets se crée de la manière suivante :
-> network.addGroup(Item.class.getSimpleName())
-Il existe aussi une méthode NetworkInterface.addGroup(String name, boolean id). Celle-ci crée en faite 2 groupes : name et id-name. Id-name est un groupe contenant des Advertisements condensés pour optimiser la bande passante.
+`network.addGroup(Item.class.getSimpleName())`
+
+Il existe aussi une méthode `NetworkInterface.addGroup(String name, boolean id)`. Celle-ci crée en faite 2 groupes : name et id-name. Id-name est un groupe contenant des Advertisements condensés pour optimiser la bande passante.
