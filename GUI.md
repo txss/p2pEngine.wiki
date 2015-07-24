@@ -6,7 +6,7 @@ Il n'y a qu'une seule page html pour la GUI, ce choix permet de n'avoir rien de 
 
 _exemple :_`
 
-PageBonjour =
+    PageBonjour =
 
               {element:"div", attributes:{}, inside:[
 
@@ -24,7 +24,7 @@ PageBonjour =
 
        ]};
 
-$("body").append(getElement(PageBonjour));
+    $("body").append(getElement(PageBonjour));
 
 `
 
