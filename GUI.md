@@ -6,25 +6,18 @@ Il n'y a qu'une seule page html pour la GUI, ce choix permet de n'avoir rien de 
 
 _exemple :_
 
-`PageBonjour =
-
+`
+PageBonjour =
               {element:"div", attributes:{}, inside:[
-
               {element:"h1", attributes:{}, inside:[
-
                      {element:"text", value:"Page bonjour"},
-
               ]},
-
               {element:"p", attributes:{}, inside:[
-
                      {element:"text", value:"Bonjour"}
-
               ]}
-
        ]};
-
-$("body").append(getElement(PageBonjour));`
+$("body").append(getElement(PageBonjour));
+`
 
 Sur cet exemple, l'objet PageBonjour est un objet JSON qui contient un div, lui même contenant un titre et un paragraphe. Le ligne de code JQuery permet d'ajouter à l'élément body un element html généré à partir de l'objet PageBonjour.
 La fonction getElement(JSONObject) est une fonction qui prend en entrée un objet JSON, correctement formé et le transforme en élément HTML.
