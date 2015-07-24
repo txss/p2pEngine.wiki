@@ -30,6 +30,16 @@ Il reste maintenant plusieurs méthodes à implémenter (Référez vous à la do
 - `getSimpleName()`
 - `getAdvertisementName()`
 - `setKeys()`
-- `putValues`
+- `putValues()`
 - `handleElement(Element e)`
 
+Une fois que les méthodes ont été implémenter, vous pouvez publier une instance avec la méthode `publish(NetworkInterface n)`
+Mais au préalable, assurez vous que le groupe de la classe à été crée !
+
+## Propriétaire d'un advertisement
+On peut si on le souhaite être proprietaire de l'advertisement et de le **signer**. Vous pouvez définir le propriétaire d'un advertisement en lui donnant une clé publique, grâce à la méthode `setKeys(AsymKeyImpl keys)` . Ce n'est pas obligatoire d'appelé cette méthode, mais c'est plus simple pour que les autres vérifie votre signature.
+
+Vous pouvez donc signer l'advertisement avec votre jeu de clé, grâce à la méthode `sign(AsymKeysImpl keys)` et vérifier la signature avec `checkSignature(AsymKeyImpl keys)`
+Cela à pour conséquence que, si quelqu'un d'autre modifie l'advertisement (sous forme de classe ou XML), la signature deviendra invalide.
+
+## Exemple d'advertisement
