@@ -4,14 +4,14 @@ Il n'y a qu'une seule page html pour la GUI, ce choix permet de n'avoir rien de 
 
 _exemple :_
 `PageBonjour =`
-`_______{element:"div", attributes:{}, inside:[`
-`______________{element:"h1", attributes:{}, inside:[`
-`_____________________{element:"text", value:"Page bonjour"},`
-`______________]},`
-`______________{element:"p", attributes:{}, inside:[`
-`_____________________{element:"text", value:"Bonjour"}`
-`______________]}`
-`_______]};`
+`       {element:"div", attributes:{}, inside:[`
+`              {element:"h1", attributes:{}, inside:[`
+`                     {element:"text", value:"Page bonjour"},`
+`              ]},`
+`              {element:"p", attributes:{}, inside:[`
+`                     {element:"text", value:"Bonjour"}`
+`              ]}`
+`       ]};`
 `$("body").append(getElement(PageBonjour));`
 
 Sur cet exemple, l'objet PageBonjour est un objet JSON qui contient un div, lui même contenant un titre et un paragraphe. Le ligne de code JQuery permet d'ajouter à l'élément body un element html généré à partir de l'objet PageBonjour.
