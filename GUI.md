@@ -4,7 +4,7 @@
 La partie graphique est en Java et Javascript (Jquery).
 Il n'y a qu'une seule page html pour la GUI, ce choix permet de n'avoir rien de codé en dur. Tout ce qui s'affichera est généré par du Javascript. Le choix a été fait de mettre en place des objets JSON pour décrire le contenu des divers modules qui s'afficheront.
 
-_exemple :_`
+_exemple :_
 
     PageBonjour =
 
@@ -26,7 +26,6 @@ _exemple :_`
 
     $("body").append(getElement(PageBonjour));
 
-`
 
 Sur cet exemple, l'objet PageBonjour est un objet JSON qui contient un div, lui même contenant un titre et un paragraphe. Le ligne de code JQuery permet d'ajouter à l'élément body un element html généré à partir de l'objet PageBonjour.
 La fonction getElement(JSONObject) est une fonction qui prend en entrée un objet JSON, correctement formé et le transforme en élément HTML.
@@ -50,11 +49,11 @@ Les interlocuteurs communique ensuite avec les ManagerBridge qui sert de pont en
 Les requêtes sont envoyé sous la forme d'objet JSON, elles doivent toujours contenir le nom de la requête et un contenu qui lui même peut contenir toutes les informations nécessaires au traitement ou ne rien contenir du tout. Les réponses sont construites exactement de la même manière.
 
 _exemple :_
-> data = {
-> 	query:"loadItem",
-> 	content:{
-> 		itemKey:"1557846-35431-343861-3138-413131",
-> 		owner:"Eldoran"
-> 	}
-> }
-***
+    data = {
+     	query:"loadItem",
+     	content:{
+     		itemKey:"1557846-35431-343861-3138-413131",
+     		owner:"Eldoran"
+     	}
+     }
+
