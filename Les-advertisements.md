@@ -30,6 +30,6 @@ Il reste maintenant plusieurs méthodes à implémenter (Référez vous à la do
 - `getSimpleName()`
 - `getAdvertisementName()`
 - `setKeys()`
-- `putValues̀
+- `putValues`
 - `handleElement(Element e)`
 
