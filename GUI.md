@@ -5,25 +5,25 @@ La partie graphique est en Java et Javascript (Jquery).
 Il n'y a qu'une seule page html pour la GUI, ce choix permet de n'avoir rien de codé en dur. Tout ce qui s'affichera est généré par du Javascript. Le choix a été fait de mettre en place des objets JSON pour décrire le contenu des divers modules qui s'afficheront.
 
 _exemple :_
-`PageBonjour =`
+`PageBonjour =
 
-`              {element:"div", attributes:{}, inside:[`
+              {element:"div", attributes:{}, inside:[
 
-`              {element:"h1", attributes:{}, inside:[`
+              {element:"h1", attributes:{}, inside:[
 
-`                     {element:"text", value:"Page bonjour"},`
+                     {element:"text", value:"Page bonjour"},
 
-`              ]},`
+              ]},
 
-`              {element:"p", attributes:{}, inside:[`
+              {element:"p", attributes:{}, inside:[
 
-`                     {element:"text", value:"Bonjour"}`
+                     {element:"text", value:"Bonjour"}
 
-`              ]}`
+              ]}
 
-`       ]};`
+       ]};
 
-`$("body").append(getElement(PageBonjour));`
+$("body").append(getElement(PageBonjour));`
 
 Sur cet exemple, l'objet PageBonjour est un objet JSON qui contient un div, lui même contenant un titre et un paragraphe. Le ligne de code JQuery permet d'ajouter à l'élément body un element html généré à partir de l'objet PageBonjour.
 La fonction getElement(JSONObject) est une fonction qui prend en entrée un objet JSON, correctement formé et le transforme en élément HTML.
