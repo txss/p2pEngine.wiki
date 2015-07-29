@@ -34,9 +34,13 @@ Le fichier htmlGenerator.js contient les méthodes de génération générales.
 ## Communication Javascript/Java :
 ### Côté Javascript :
 La gestion de la socket est réalisé par le fichier websocket.js. Ce fichier contient quatre méthodes :
+
 → openSocket() : qui sert à ouvrir une socket pour pouvoir communiquer avec la partie Java
+
 → serverReply(data) : qui capture les messages envoyés par la partie Java et les rediriger vers les bonnes méthodes.
+
 → sendQuery(query, content) : qui permet d'envoyer un requête dont le titre est query et qui contiendra l'objet JSON content.
+
 → sendQueryEmpty(query) : qui permet d'envoyer une requête sans contenu dont le titre est query.
 
 ### Côté Java :
