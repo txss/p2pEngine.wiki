@@ -176,7 +176,7 @@ La méthode `handleElement` fait l'opération un peu inverse, comment "remplir" 
 
 Et voilà, c'est quasiment fini ! Maintenant il faut dire à JXTA quel classe instancier quand il reçoit un advertisement de type "MyUser".
 
-La manière la plus simple et de rajouter une méthode statique en utilisant une classe prévu pour l'enregistrement des advertisements, `AdvertisementInstanciator`.
+La manière la plus simple et de rajouter une méthode statique en utilisant une classe prévu pour l'enregistrement des advertisements, `AdvertisementInstanciator`. Vous devez ensuite appeler la méthode `register` nouvellement crée au début de votre programme, après le démarrage de JXTA par exemple.
 
     	public static void register() {
 		MyUser u = new MyUser();
