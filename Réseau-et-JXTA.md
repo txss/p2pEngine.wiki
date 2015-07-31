@@ -17,7 +17,7 @@ tcp://adresse:port
 A savoir qu'il faut configurer son PC ainsi que son routeur si l'on souhaite que quelqu'un ajoute notre adresse. Cela n'est pas nécessaire dans le sens inverse. Si votre PC peut donc être contacté depuis l'extérieur, il peut devenir un **Rendez-vous**.
 
 ## Les Advertisements
--> Lien vers la page advertisements
+[[Lire la page sur les Advertisements|Les-advertisements]]
 
 ## Les groupes
 Les groupes sont des sortes d'espace de noms. On ne peut trouver que les objets de son groupe, et seulement ceux là (pas ceux du groupe parent ou d'un sous groupe). Cela permet de créer différents groupes (différente communautés, intérêts) et sous groupes (un groupe pour chaque type de ressources, objets, utilisateurs, messages …) 
