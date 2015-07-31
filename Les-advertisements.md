@@ -138,16 +138,20 @@ Nous avons donc un utilisateur avec un login et un mot de passe. Une fois l'util
 Notre classe est maintenant un Advertisement, mais il sera vide. Il faut implémenter les nouvelles méthodes. Je vous conseille d'aller voir la documentation d'AbstractAdvertisement pour voir toute les nouvelles méthode fournie et déjà implémentés.
 
 **getSimpleName()** la plupart du temps cette implémentation suffit. Elle est nécessaire à cause de la conception de Java. (`getClass()` si appelée dans la classe parente représente `AbstractAdvertisement`, et non `MyUser`, alors que `getSimpleName()` appelle `getClass()` dans la _"bonne"_ classe).
+
     public String getSimpleName() {
 		return this.getClass().getSimpleName();
 	}
+
 Dans le même genre que getSimpleName mais en plus précis. En effer chaque Advertisement doit avoir un nom unique.
+
     protected String getAdvertisementName() {
 		return this.getClass().getName();
 	}
 
 C'est ici qu'on définis les champs et l'Advetisement ainsi que leur propriété (voir documentation de `addKey`)
 Ici les champs sont login (indexé, ne peut pas être mise à jour) et password (non indexé, mais peut être mis à jour).
+
     protected void setKeys() {
 		addKey("login", true, false);
 		addKey("password", false, true);
@@ -173,6 +177,7 @@ La méthode `handleElement` fait l'opération un peu inverse, comment "remplir" 
 Et voilà, c'est quasiment fini ! Maintenant il faut dire à JXTA quel classe instancier quand il reçoit un advertisement de type "MyUser".
 
 La manière la plus simple et de rajouter une méthode statique en utilisant une classe prévu pour l'enregistrement des advertisements, `AdvertisementInstanciator`.
+
     	public static void register() {
 		MyUser u = new MyUser();
 		AdvertisementFactory.registerAdvertisementInstance(u.getAdvType(), 
