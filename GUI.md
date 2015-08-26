@@ -73,4 +73,22 @@ Dans les formulaire d'ajout et de modification, on a la possibilité d'ajouter u
 ## Search Object : 
 Il s'agit du moteur de recherche de l'application. Ce moteur de recherche va chercher sur le réseau des items (et uniquement des items) en se basant sur son titre. La recherche n'est pas une recherche exacte, c'est à dire qu'en recherchant "patate" on peut trouver "patate", comme "patates" ou encore "patates fraîches".
 _A ajouter ultérieurement :_
-La recherche améliorer dont la grammaire est définie à la page [Recherche Avancée]<https://github.com/pja35/p2pEngine/wiki/Recherche-Avanc%C3%A9e>
+La recherche améliorer dont la grammaire est définie à la page <https://github.com/pja35/p2pEngine/wiki/Recherche-Avanc%C3%A9e>
+## Contracts :
+Il s'agit de la page contenant la liste des contrats avec leur état (brouillon, en cours, signé ou à signer).
+En cliquant sur un des contrats existant, s'il est en mode draft (brouillon) on peut l'éditer, sinon, s'il est dans un autre mode, aucun des changements ne sera sauvegardé.
+
+On peut aussi grace à cette page créer un nouveau contrat (en indiquant ou non son titre).
+
+Pour ajouter des objets, il faut les avoir ajouté à ses favoris.
+
+Les contrats sont composé d'une liste d'objet, de la liste des propriétaires de ces objets (les signataires), d'une liste de régles d'échange (tel objet va de tel personne à tel autre personne) et d'une liste de clause que l'on peut définir une à une.
+
+Le bouton **Lauch signature protocol** permet d'initialiser le protocol de signature de contrat (pour le moment Sigma protocol ou AVProtocol).
+
+_A ajouter ultérieurement :_
+* Faire en sorte que l'on puisse ajouter des objets lors de la recherche au contrat de son choix.
+* Ajouter une génération de PDF pour les contrats.
+
+## Messages :
+
