@@ -8,6 +8,6 @@
 * Dubuis Michaël
 * Prudhomme Julien
 
-**Initiateurs du projet :**
+**Initiateurs/Chefs du projet :**
 * Arrighi Pablo
 * Perrot Kévin
