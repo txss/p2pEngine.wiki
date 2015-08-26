@@ -74,7 +74,7 @@ Dans les formulaire d'ajout et de modification, on a la possibilité d'ajouter u
 Il s'agit du moteur de recherche de l'application. Ce moteur de recherche va chercher sur le réseau des items (et uniquement des items) en se basant sur son titre. La recherche n'est pas une recherche exacte, c'est à dire qu'en recherchant "patate" on peut trouver "patate", comme "patates" ou encore "patates fraîches".
 
 _A ajouter ultérieurement :_
-La recherche améliorer dont la grammaire est définie à la page <https://github.com/pja35/p2pEngine/wiki/Recherche-Avanc%C3%A9e>
+La recherche améliorer dont la grammaire est définie à la page [[Recherche-Avancée]]
 ## Contracts :
 Il s'agit de la page contenant la liste des contrats avec leur état (brouillon, en cours, signé ou à signer).
 En cliquant sur un des contrats existant, s'il est en mode draft (brouillon) on peut l'éditer, sinon, s'il est dans un autre mode, aucun des changements ne sera sauvegardé.
