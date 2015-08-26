@@ -72,6 +72,7 @@ En cliquant sur un objet existant déjà, on fait apparaître le formulaire d'é
 Dans les formulaire d'ajout et de modification, on a la possibilité d'ajouter une image (qui sera convertie au format base64) ou de prendre une photo via la webcam (photo qui sera convertie au format base64).
 ## Search Object : 
 Il s'agit du moteur de recherche de l'application. Ce moteur de recherche va chercher sur le réseau des items (et uniquement des items) en se basant sur son titre. La recherche n'est pas une recherche exacte, c'est à dire qu'en recherchant "patate" on peut trouver "patate", comme "patates" ou encore "patates fraîches".
+
 _A ajouter ultérieurement :_
 La recherche améliorer dont la grammaire est définie à la page <https://github.com/pja35/p2pEngine/wiki/Recherche-Avanc%C3%A9e>
 ## Contracts :
