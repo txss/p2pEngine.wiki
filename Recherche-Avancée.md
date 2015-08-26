@@ -38,7 +38,8 @@ _Exemple_ :
 ## Exemple d'utilisation :
 _Je veux trouver des patates proposées par des utilisateurs cherchant des carottes._ :
 
-* **owner:owner<(title:Carotte AND type:DEMAND) AND (title:Patate AND type:OFFER)**
+* **owner:owner<(title:Carotte AND type:DEMAND) AND title:Patate AND type:OFFER**
+* **owner:owner<(title:Carotte type:DEMAND) title:Patate type:OFFER**
 
 _Je veux trouver des patates dans la région de Marseille ou Paris._ :
 
