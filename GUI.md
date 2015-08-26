@@ -91,4 +91,29 @@ _A ajouter ultérieurement :_
 * Ajouter une génération de PDF pour les contrats.
 
 ## Messages :
+Il s'agit là d'une sorte de boite mail en P2P, son fonctionnement est standard et similaire à la plupart des gestionnaires de mail.
 
+## Favorites :
+Les favoris servent à stocker temporairement une liste d'objets qui nous intéressent. C'est à partir de là que l'on ajoutera des objets au contrat. Les favoris peuvent être affiché sur n'importe quelle page. C'est le seul bouton du menu ayant un fonctionnement différent. Il permet de faire apparaître et disparaître les favoris.
+
+## Menu Settings :
+Il contient les sous parties suivantes :
+* Bootstrap
+* Profile
+* Logout
+* Turn Off
+### Bootstrap :
+Il s'agit du système permettant d'inviter des amis à utiliser l'application. Nous avons fait le choix de générer un lien du type _mailto_ plutôt que d'envoyer un mail via Java car l'identifiant et le mot de passe de l'utilisateur sont nécessaire, ce qui n'inspire par confiance.
+
+Le mail généré sera composé des différentes adresses IP connues pour pouvoir se connecter au réseau. Sans ça, l'application sera isolée.
+
+### Profile :
+Comme son nom l'indique, il s'agit d'afficher son profil personnel et de le modifié si nécessaire. Le formulaire est similaire à celui de registration.
+
+### Logout :
+Permet de se déconnecter et de se reconnecter avec un autre compte (ou le même).
+
+### Turn Off :
+Arrête complètement l'application.
+
+/ ! \ L'application ne semble pas s'arrêter pour le moment, il s'agit sans doute d'un thread qui continu de tourner.
