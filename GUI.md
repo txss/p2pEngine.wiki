@@ -4,7 +4,6 @@ La GUI utiliser du Java, du Javascript (plus spécifiquement du JQuery), du HTML
 A l'ouverture de la GUI, tout les morceaux de code HTML qu'on l'on aura besoin de charger (ou non) ultérieurement, sont stockés dans des variables globales.
 
 _exemple :_
-
     var loginForm = null;
 
     $("<div>").load("/SXPManager/html/loginForm.html", function() {
@@ -12,6 +11,8 @@ _exemple :_
     	loginForm = $(this).children();
 
     });
+
+Dans cet exemple, la page contenant le formulaire de connection est chargée dans la varibale "loginForm".
 
 ## Communication Javascript/Java :
 ### Côté Javascript :
