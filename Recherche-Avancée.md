@@ -36,14 +36,14 @@ _Exemple_ :
 **title<Patate** deviendra **title:title<Patate** et signifiera que je recherche tous les objets dont le titre contient un des titres contenant la chaine de caractère Patate. Cet utilisation n'est pas bien utile mais il permet de comprendre le fonctionnement.
 
 ## Exemple d'utilisation :
-_Je veux trouver des patates proposées par des utilisateurs cherchant des carottes._
+_Je veux trouver des patates proposées par des utilisateurs cherchant des carottes._ :
 
-**owner:owner<(title:Carotte AND type:DEMAND) AND (title:Patate AND type:OFFER)**
+            **owner:owner<(title:Carotte AND type:DEMAND) AND (title:Patate AND type:OFFER)**
 
 
 
-_Je veux trouver des patates dans la région de Marseille ou Paris._
+_Je veux trouver des patates dans la région de Marseille ou Paris._ :
 
-**title:Patate AND (country:Marseille OR country:Paris)**
+            **title:Patate AND (country:Marseille OR country:Paris)**
 
 / ! \ Attention, le champ de recherche de la localité s'appelle pour le moment "country" (il faudra sans doute le changer).
