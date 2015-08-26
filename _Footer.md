@@ -1,13 +1,13 @@
-Auteurs du Wiki :
+**Auteurs du Wiki :**
 * Dubuis Michaël
 * Prudhomme Julien
 
-Développeurs :
+**Développeurs :**
 * Boukhris Sarah
 * Chtiwi El Mehdi
 * Dubuis Michaël
 * Prudhomme Julien
 
-Initiateurs du projet :
+**Initiateurs du projet :**
 * Arrighi Pablo
 * Perrot Kévin
