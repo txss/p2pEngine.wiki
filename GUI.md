@@ -1,35 +1,17 @@
 # Fonctionnement GUI
-La partie graphique est en Java et Javascript (Jquery).
-Il n'y a qu'une seule page html pour la GUI, ce choix permet de n'avoir rien de codé en dur. Tout ce qui s'affichera est généré par du Javascript. Le choix a été fait de mettre en place des objets JSON pour décrire le contenu des divers modules qui s'afficheront.
+La GUI utiliser du Java, du Javascript (plus spécifiquement du JQuery), du HTML et du CSS. Il n'y a qu'une seule page qui sera remplie et vidée au besoin, ceci afin d'évite d'avoir à refermer et réouvrir des websockets.
 
-_exemple :_
+A l'ouverture de la GUI, tout les morceaux de code HTML qu'on l'on aura besoin de charger (ou non) ultérieurement, sont stockés dans des variables globales.
 
-    PageBonjour =
+_exemple :_
 
-              {element:"div", attributes:{}, inside:[
+var loginForm = null;
 
-              {element:"h1", attributes:{}, inside:[
+$("<div>").load("/SXPManager/html/loginForm.html", function() {
 
-                     {element:"text", value:"Page bonjour"},
+	loginForm = $(this).children();
 
-              ]},
-
-              {element:"p", attributes:{}, inside:[
-
-                     {element:"text", value:"Bonjour"}
-
-              ]}
-
-       ]};
-
-    $("body").append(getElement(PageBonjour));
-
-
-Sur cet exemple, l'objet PageBonjour est un objet JSON qui contient un div, lui même contenant un titre et un paragraphe. Le ligne de code JQuery permet d'ajouter à l'élément body un element html généré à partir de l'objet PageBonjour.
-La fonction getElement(JSONObject) est une fonction qui prend en entrée un objet JSON, correctement formé et le transforme en élément HTML.
-
-Le fichier variables.js contient tous les objets JSON responsables de la génération des pages.
-Le fichier htmlGenerator.js contient les méthodes de génération générales.
+});
 
 ## Communication Javascript/Java :
 ### Côté Javascript :
