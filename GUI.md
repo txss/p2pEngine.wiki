@@ -5,13 +5,13 @@ A l'ouverture de la GUI, tout les morceaux de code HTML qu'on l'on aura besoin d
 
 _exemple :_
 
-var loginForm = null;
+    var loginForm = null;
 
-$("<div>").load("/SXPManager/html/loginForm.html", function() {
+    $("<div>").load("/SXPManager/html/loginForm.html", function() {
 
-	loginForm = $(this).children();
+    	loginForm = $(this).children();
 
-});
+    });
 
 ## Communication Javascript/Java :
 ### Côté Javascript :
