@@ -38,11 +38,11 @@ _Exemple_ :
 ## Exemple d'utilisation :
 _Je veux trouver des patates proposées par des utilisateurs cherchant des carottes._ :
 
-      **owner:owner<(title:Carotte AND type:DEMAND) AND (title:Patate AND type:OFFER)**
+   **owner:owner<(title:Carotte AND type:DEMAND) AND (title:Patate AND type:OFFER)**
 
 
 
 _Je veux trouver des patates dans la région de Marseille ou Paris._ :
-      **title:Patate AND (country:Marseille OR country:Paris)**
+   **title:Patate AND (country:Marseille OR country:Paris)**
 
 / ! \ Attention, le champ de recherche de la localité s'appelle pour le moment "country" (il faudra sans doute le changer).
