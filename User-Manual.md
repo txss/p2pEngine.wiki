@@ -6,7 +6,7 @@ Login.
 
 Create an Object. Make it a favourite.
 
-Some other user in the same LAN does the same.
+_Some other user in the same LAN does the same._
 
 Search for his Object. Make it a favourite.
 
