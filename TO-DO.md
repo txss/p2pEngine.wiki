@@ -37,6 +37,12 @@ Make the Java backend Android compatible? (Look at Peerdroid for P2P, Multiplatf
 
 Move app onto server, and make frontend accessible, after authentication, by a standalone Android app which just opens it in a browser (hiding the browser).
 
+### Add a trust system.
+
+Once a contract is signed, you get to evaluate the parties. 
+
+Make sure this is authentified: no one can just generate good/bad comments.
+
 ### Code improvements
 
 Application components having a pointer to Application.
