@@ -27,6 +27,16 @@ Look at package scr/main/java/model/network/search. This is the current search. 
 
 You need to be able to parse a search expression into a tree of such classes. You could use JavaCC and JJTree for that. 
 
+### Port to Android.
+
+3 Options.
+
+All in JS Solution? (Look at Kademlia for P2P via Websockets, Angular JS...)
+
+Make the Java backend Android compatible? (Look at Peerdroid for P2P, Multiplatform frameworks for Java...)
+
+Move app onto server, and make frontend accessible, after authentication, by a standalone Android app which just opens it in a browser (hiding the browser).
+
 ### Code improvements
 
 Application components having a pointer to Application.
