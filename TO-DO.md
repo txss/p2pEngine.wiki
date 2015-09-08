@@ -49,6 +49,15 @@ Application components having a pointer to Application.
 
 Lost connection popup.
 
+### Features
+
+Ban an illegal content that you may host locally for resilience.
+
+Ways to authentify physical people with their keys? Certification Agencies?
+
+Legal aspects.
+
+
 ### Bugs
 
 Being able to favourite other user object.
@@ -58,6 +67,5 @@ Able to use a known user's key (Input format).
 Complete contract signature.
 
 Check uncontrolled resilience overnight.
-
 
 
