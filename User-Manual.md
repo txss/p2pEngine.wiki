@@ -2,9 +2,13 @@
 
 Register.
 Login.
-Create an Object.
-
+Create an Object. Make it a favourite.
 Some other user in the same LAN does the same.
+Search for his Object. Make it a favourite.
+Create a contract.
+Open favourites.
+Choose his Object.
+Add to contract.
+Add yours.
 
-Then: create a contract involving both objects.
 Launch contract signature.
