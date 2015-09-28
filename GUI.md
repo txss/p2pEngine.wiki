@@ -28,7 +28,7 @@ La gestion de la socket est réalisé par le fichier websocket.js. Ce fichier co
 
 ### Côté Java :
 Du côté Java, la classe Server gère l'ouverture de la websocket (Java) et de la redirection des requêtes vers les bonnes classes. Afin de simplifier le traitement des requêtes, chacune est traité par une classe différente. Afin de déclarer une nouvelle requête, il suffit de créer une classe étendant la classe abstraite AbstractInterlocutor et déclarer la nouvelle classe dans la classe Server.
-Les interlocuteurs communique ensuite avec les ManagerBridge qui sert de pont entre les différents manager de l'application (partie model) et les différents interlocuteurs (partie view).
+Les interlocuteurs communiquent ensuite avec les ManagerBridge qui servent de pont entre les différents manager de l'application (partie model) et les différents interlocuteurs (partie view).
 
 ### Les requêtes :
 Les requêtes sont envoyé sous la forme d'objet JSON, elles doivent toujours contenir le nom de la requête et un contenu qui lui même peut contenir toutes les informations nécessaires au traitement ou ne rien contenir du tout. Les réponses sont construites exactement de la même manière.
