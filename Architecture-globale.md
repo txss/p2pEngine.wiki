@@ -29,7 +29,7 @@ peut changer la partie graphique sans que cela n'influe sur le réseau. Pour cet
 fait de créer l'interface en html, javascript et css. Puis les données transitent via des websockets
 jusqu'à la partie Java du Controler. Le controler redirige ensuite les données dans les bonnes
 méthodes du package model. Contrairement au reste de l'application, ce package n'en est pas
-vraiment eu puisqu'il ne contient pas de code Java.
+vraiment un puisqu'il ne contient pas de code Java.
 
 ## 2. Structure de données
 ### 2.1. User, Item, Favorites et Deal
