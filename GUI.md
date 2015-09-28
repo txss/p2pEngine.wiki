@@ -1,4 +1,5 @@
 # Fonctionnement GUI
+
 La GUI utilise du Java, du Javascript (plus spécifiquement du JQuery), du HTML et du CSS. Il n'y a qu'une seule page qui sera remplie et vidée au besoin, ceci afin d'éviter d'avoir à refermer et réouvrir des websockets.
 
 A l'ouverture de la GUI, tout les morceaux de code HTML que l'on aura besoin de charger (ou non) ultérieurement, sont stockés dans des variables globales.
@@ -15,7 +16,9 @@ _exemple :_
 Dans cet exemple, la page contenant le formulaire de connection est chargée dans la varibale "loginForm".
 
 ## Communication Javascript/Java :
+
 ### Côté Javascript :
+
 La gestion de la socket est réalisé par le fichier websocket.js. Ce fichier contient quatre méthodes :
 
 → openSocket() : qui sert à ouvrir une socket pour pouvoir communiquer avec la partie Java
@@ -27,10 +30,12 @@ La gestion de la socket est réalisé par le fichier websocket.js. Ce fichier co
 → sendQueryEmpty(query) : qui permet d'envoyer une requête sans contenu dont le titre est query.
 
 ### Côté Java :
+
 Du côté Java, la classe Server gère l'ouverture de la websocket (Java) et de la redirection des requêtes vers les bonnes classes. Afin de simplifier le traitement des requêtes, chacune est traité par une classe différente. Afin de déclarer une nouvelle requête, il suffit de créer une classe étendant la classe abstraite AbstractInterlocutor et déclarer la nouvelle classe dans la classe Server.
 Les interlocuteurs communiquent ensuite avec les ManagerBridge qui servent de pont entre les différents manager de l'application (partie model) et les différents interlocuteurs (partie view).
 
 ### Les requêtes :
+
 Les requêtes sont envoyées sous la forme d'objet JSON, elles doivent toujours contenir le nom de la requête et un contenu qui lui même peut contenir toutes les informations nécessaires au traitement ou ne rien contenir du tout. Les réponses sont construites exactement de la même manière.
 
 _exemple :_
@@ -52,40 +57,53 @@ _exemple :_
 ***
 
 # Utilisation de la GUI
+
 Lors de la première utilisation, après lancement de l'application, un onglet s'ouvre dans le navigateur par défaut, proposant de se logger à l'application. Cette première page propose aussi de s'inscrire ou de régler les préférences de bootstrap (Bootstrap Settings).
+
 ## Bootstrap Setting :
-Si on souhaite se connecter à d'autres utilisateurs sur un réseau local, il n'est pas utile d'utiliser le bouton Bootstrap Settings. Si par contre on souhaite rejoindre un réseau extérieur, il faut forcément passé par le réglage du bootstrap. Pour cela, il faut que l'un des utilisateurs présent sur le réseau est invité le nouveau utilisateur qui doit copier/coller la liste des ip (protocole TCP) qu'il a reçu par mail et valider. Il faut ensuite relancer l'application pour qu'elle puisse appliquer le bootstrap.
+
+Si on souhaite se connecter à d'autres utilisateurs sur un réseau local, il n'est pas utile d'utiliser le bouton Bootstrap Settings. Si par contre on souhaite rejoindre un réseau extérieur, il faut forcément passer par le réglage du bootstrap. Pour cela, il faut que l'un des utilisateurs présents sur le réseau ait invité le nouvel utilisateur, qui doit copier/coller la liste des IP (protocole TCP) qu'il a reçu par mail, et valider. Il faut ensuite relancer l'application pour qu'elle puisse appliquer le bootstrap.
+
 ## Inscription :
+
 En cliquant sur le bouton Registration, on accède à un formulaire d'inscription, il suffit de compléter les champs et de valider. L'interface affiche le message suivant :
 « Account created locally. You must log in at least once to complete registration. »
-Il faudra se connecter au moins une fois pour compléter l'inscription. Lors de la déconnexion, le compte actuel est enregistrer sur le disque dur. Ce qui signifie que même hors connexion (en restant sur la même machine) on peut travailler sur son compte, ajouter des objets, … Ces modifications ne seront prise en compte que lors de la prochaine connexion.
+Il faudra se connecter au moins une fois pour compléter l'inscription. Lors de la déconnexion, le compte actuel est enregistré en local sur le disque dur. Ce qui signifie que même hors connexion (en restant sur la même machine) on peut travailler sur son compte, ajouter des objets, etc. Ces modifications ne seront prises en compte que lors de la prochaine connexion.
+
 ## Connexion :
-Pour se connecter à l'application (avec ou sans une connexion au réseau), il suffit de rentrer l'identifiant et le mot de passe renseigné lors de l'inscription. Si le mot de passe est erroné ou si le compte utilisateur n'est pas trouvé, un message apparaîtra (vérifier alors que vous vous êtes correctement inscrit et que le réseau est disponible).
+
+Pour se connecter à l'application (avec ou sans une connexion au réseau), il suffit de rentrer l'identifiant et le mot de passe renseignés lors de l'inscription. Si le mot de passe est erroné ou si le compte utilisateur n'est pas trouvé, un message apparaîtra (vérifiez alors que vous vous êtes correctement inscrit et que le réseau est disponible).
+
 ## My objects :
-La première page qui s'affiche après la connexion est le gestionnaire des objets permettant de voir la liste des objets que l'on a déjà proposé à l'échange (en demande ou en offre).
+
+La première page qui s'affiche après la connexion est le gestionnaire des objets permettant de voir la liste des objets que l'on a déjà proposés à l'échange (en demande ou en offre).
 
 En cliquant sur le bouton d'ajout d'objet, un formulaire d'ajout d'objet permet d'enregistrer des objets supplémentaires dans l'application.
 
 En cliquant sur un objet existant déjà, on fait apparaître le formulaire d'édition de l'objet.
 
+Dans les formulaires d'ajout et de modification, on a la possibilité d'ajouter une image (qui sera convertie au format base64) ou de prendre une photo via la webcam (photo qui sera convertie au format base64).
 
-Dans les formulaire d'ajout et de modification, on a la possibilité d'ajouter une image (qui sera convertie au format base64) ou de prendre une photo via la webcam (photo qui sera convertie au format base64).
 ## Search Object : 
+
 Il s'agit du moteur de recherche de l'application. Ce moteur de recherche va chercher sur le réseau des items (et uniquement des items) en se basant sur son titre. La recherche n'est pas une recherche exacte, c'est à dire qu'en recherchant "patate" on peut trouver "patate", comme "patates" ou encore "patates fraîches".
 
 _A ajouter ultérieurement :_
-La recherche améliorer dont la grammaire est définie à la page [[Recherche Avancée|Recherche-Avancée]]
+La recherche améliorée dont la grammaire est définie à la page [[Recherche Avancée|Recherche-Avancée]]
+
 ## Contracts :
+
 Il s'agit de la page contenant la liste des contrats avec leur état (brouillon, en cours, signé ou à signer).
-En cliquant sur un des contrats existant, s'il est en mode draft (brouillon) on peut l'éditer, sinon, s'il est dans un autre mode, aucun des changements ne sera sauvegardé.
 
-On peut aussi grace à cette page créer un nouveau contrat (en indiquant ou non son titre).
+En cliquant sur un des contrats existants, s'il est en mode draft (brouillon) on peut l'éditer, sinon, s'il est dans un autre mode, aucun des changements ne sera sauvegardé.
 
-Pour ajouter des objets, il faut les avoir ajouté à ses favoris.
+On peut aussi grâce à cette page créer un nouveau contrat (en indiquant ou non son titre).
 
-Les contrats sont composé d'une liste d'objet, de la liste des propriétaires de ces objets (les signataires), d'une liste de régles d'échange (tel objet va de tel personne à tel autre personne) et d'une liste de clause que l'on peut définir une à une.
+Pour ajouter des objets à un contrat, il faut les avoir ajoutés à ses favoris.
 
-Le bouton **Lauch signature protocol** permet d'initialiser le protocol de signature de contrat (pour le moment Sigma protocol ou AVProtocol).
+Les contrats sont composés d'une liste d'objets, de la liste des propriétaires de ces objets (les signataires), d'une liste de règles d'échange (tel objet va de telle personne à telle autre personne) et d'une liste de clauses que l'on peut définir une à une.
+
+Le bouton **Launch signature protocol** permet d'initialiser le protocole de signature de contrat (pour le moment Sigma protocol ou AVProtocol).
 
 _A ajouter ultérieurement :_
 * Faire en sorte que l'on puisse ajouter des objets lors de la recherche au contrat de son choix.
