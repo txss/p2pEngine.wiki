@@ -66,7 +66,7 @@ description, une image (en base 64), son pays, la méthode de contact du propri�
 en ligne, la durée de vie de la proposition d'échange et le type (proposition ou souhait).
 On peut donc voir ici que le Manager est la classe centrale dans la gestion des données ; c'est elle
 qui contient toutes les informations nécessaires à l'application. On retrouve dans cette classe les
-méthodes permettant d'ajouter, de modifier ou de supprimer des utilisateurs et des objets. Ce choix a été fait car il permet de faire toutes les vérifications de validité et de récencer des données dans une
+méthodes permettant d'ajouter, de modifier ou de supprimer des utilisateurs et des objets. Ce choix a été fait car il permet de faire toutes les vérifications de validité et de recenser des données dans une
 seule classe.
 ### 2.3. Sharing Manager
 On voit aussi qu'il existe une classe nommée SharingManager. Nous avons fait le choix pour
