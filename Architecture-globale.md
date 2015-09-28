@@ -91,11 +91,8 @@ Ladite date est mise à jour lors d'une signature (qui doit toujours précéder 
 La partie communication de l'application est contenue par le package « network » du model.
 Celui-ci contient un package « communication », un package « search » ainsi qu'une classe
 Network et son interface.
-En analysant les échanges entre les différents pairs, nous nous sommes rendus compte qu'il était
-assez facile d'usurper l'identité d'un autre pair. La modification de sa clé publique par une autre
-(dont la clé privée est connue) permettait de connaître le contenu de tous les messages lui étant
-adressés. Nous avons donc fait le choix de définir l'identité d'un compte, non plus avec son
-identifiant (nickname) mais grâce à sa clé publique.
+L'identité d'un compte est définie par sa clé publique, les identifiants (nickname) étant uniquement une information "human friendly" associée à un compte (plusieurs comptes peuvent posséder le même identifiant).
+Remarque : En définissant l'identité par l'identifiant (nickname), une analyse des échanges entre les différents pairs permet facilement d'usurper l'identité d'un autre pair. La modification de sa clé publique par une autre (dont la clé privée est connue) permet en effet de connaître le contenu de tous les messages lui étant adressés.
 ### 3.1. Network
 La classe Network qui implémente l'interface NetworkInterface est le coeur de la communication
 de l'application. Elle permet de paramétrer la librairie JXTA, de créer une connexion et les groupes
