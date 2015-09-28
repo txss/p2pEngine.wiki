@@ -1,5 +1,5 @@
 # Fonctionnement GUI
-La GUI utiliser du Java, du Javascript (plus spécifiquement du JQuery), du HTML et du CSS. Il n'y a qu'une seule page qui sera remplie et vidée au besoin, ceci afin d'évite d'avoir à refermer et réouvrir des websockets.
+La GUI utilise du Java, du Javascript (plus spécifiquement du JQuery), du HTML et du CSS. Il n'y a qu'une seule page qui sera remplie et vidée au besoin, ceci afin d'éviter d'avoir à refermer et réouvrir des websockets.
 
 A l'ouverture de la GUI, tout les morceaux de code HTML qu'on l'on aura besoin de charger (ou non) ultérieurement, sont stockés dans des variables globales.
 
