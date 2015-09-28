@@ -52,7 +52,7 @@ _exemple :_
 ***
 
 # Utilisation de la GUI
-Lors de la première utilisation, après lancement de l'application, un onglet s'ouvre dans le navigateur par défaut proposant de se logger à l'application. Cette première page propose aussi de s'inscrire ou de régler les préférence de bootstrap (Bootstrap Settings).
+Lors de la première utilisation, après lancement de l'application, un onglet s'ouvre dans le navigateur par défaut, proposant de se logger à l'application. Cette première page propose aussi de s'inscrire ou de régler les préférences de bootstrap (Bootstrap Settings).
 ## Bootstrap Setting :
 Si on souhaite se connecter à d'autres utilisateurs sur un réseau local, il n'est pas utile d'utiliser le bouton Bootstrap Settings. Si par contre on souhaite rejoindre un réseau extérieur, il faut forcément passé par le réglage du bootstrap. Pour cela, il faut que l'un des utilisateurs présent sur le réseau est invité le nouveau utilisateur qui doit copier/coller la liste des ip (protocole TCP) qu'il a reçu par mail et valider. Il faut ensuite relancer l'application pour qu'elle puisse appliquer le bootstrap.
 ## Inscription :
