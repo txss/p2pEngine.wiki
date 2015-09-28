@@ -110,7 +110,7 @@ La partie communication de l'application est contenue par le package « network 
 Celui-ci contient un package « communication », un package « search » ainsi qu'une classe
 Network et son interface.
 
-L'identité d'un compte est définie par sa clé publique, les identifiants (nickname) étant uniquement une information "human friendly" associée à un compte (plusieurs comptes peuvent posséder le même identifiant).
+L'identité d'un compte est définie par sa clé publique, les identifiants (nickname) étant uniquement une information « human friendly » associée à un compte (plusieurs comptes peuvent posséder le même identifiant).
 
 Remarque : En définissant l'identité par l'identifiant (nickname), une analyse des échanges entre les différents pairs permet facilement d'usurper l'identité d'un autre pair. La modification de sa clé publique par une autre (dont la clé privée est connue) permet en effet de connaître le contenu de tous les messages lui étant adressés.
 
