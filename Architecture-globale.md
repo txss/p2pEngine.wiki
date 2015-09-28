@@ -83,7 +83,7 @@ ajouté dans cette classe abstraite des méthodes de transformation en XML, c'es
 étendant AbstractAdvertisement peut être convertie en XML par le biais de la méthode toString() ou
 getDocumentString().
 Nous avons également utilisé cette classe abstraite pour déclarer la méthode de signature. La
-signature permet de s'assurer qu'un élément est un bien un élément légal et de s'assurer de son
+signature permet de s'assurer qu'un élément est bien un élément légal et de s'assurer de son
 origine. La date de dernière mise à jour d'un élément est également contenue dans cette classe.
 Ladite date est mise à jour lors d'une signature (qui doit toujours précéder un envoi sur le réseau).
 
