@@ -77,7 +77,7 @@ réseau pour rétablir le nombre de copies (actualisées).
 ### 2.4. AbstractAdvertisement
 Les différentes classes abordées précédemment héritent de la classe d'abstraction
 AbstractAdvertisment. Cette classe étend la classe Advertisement (de la librairie JXTA), ce qui
-permet de faire des classes qui l'étendent des sujets d'advertisements. Les advertisements permettent
+permet de faire des classes qui étendent des sujets d'advertisements. Les advertisements permettent
 de faire passer des informations sur le réseau sous la forme de données XML. Nous avons donc
 ajouté dans cette classe abstraite des méthodes de transformation en XML, c'est à dire qu'une classe
 étendant AbstractAdvertisement peut être convertie en XML par le biais de la méthode toString() ou
