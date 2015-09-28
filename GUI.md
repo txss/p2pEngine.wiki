@@ -22,7 +22,7 @@ La gestion de la socket est réalisé par le fichier websocket.js. Ce fichier co
 
 → serverReply(data) : qui capture les messages envoyés par la partie Java et les rediriger vers les bonnes méthodes.
 
-→ sendQuery(query, content) : qui permet d'envoyer un requête dont le titre est query et qui contiendra l'objet JSON content.
+→ sendQuery(query, content) : qui permet d'envoyer une requête dont le titre est query et qui contiendra l'objet JSON content.
 
 → sendQueryEmpty(query) : qui permet d'envoyer une requête sans contenu dont le titre est query.
 
