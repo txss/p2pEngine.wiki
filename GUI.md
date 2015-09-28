@@ -31,7 +31,7 @@ Du côté Java, la classe Server gère l'ouverture de la websocket (Java) et de 
 Les interlocuteurs communiquent ensuite avec les ManagerBridge qui servent de pont entre les différents manager de l'application (partie model) et les différents interlocuteurs (partie view).
 
 ### Les requêtes :
-Les requêtes sont envoyé sous la forme d'objet JSON, elles doivent toujours contenir le nom de la requête et un contenu qui lui même peut contenir toutes les informations nécessaires au traitement ou ne rien contenir du tout. Les réponses sont construites exactement de la même manière.
+Les requêtes sont envoyées sous la forme d'objet JSON, elles doivent toujours contenir le nom de la requête et un contenu qui lui même peut contenir toutes les informations nécessaires au traitement ou ne rien contenir du tout. Les réponses sont construites exactement de la même manière.
 
 _exemple :_
 
