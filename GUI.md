@@ -20,14 +20,10 @@ Dans cet exemple, la page contenant le formulaire de connection est chargée dan
 ### Côté Javascript :
 
 La gestion de la socket est réalisé par le fichier websocket.js. Ce fichier contient quatre méthodes :
-
-→ openSocket() : qui sert à ouvrir une socket pour pouvoir communiquer avec la partie Java
-
-→ serverReply(data) : qui capture les messages envoyés par la partie Java et les rediriger vers les bonnes méthodes.
-
-→ sendQuery(query, content) : qui permet d'envoyer une requête dont le titre est query et qui contiendra l'objet JSON content.
-
-→ sendQueryEmpty(query) : qui permet d'envoyer une requête sans contenu dont le titre est query.
+* openSocket() : qui sert à ouvrir une socket pour pouvoir communiquer avec la partie Java
+* serverReply(data) : qui capture les messages envoyés par la partie Java et les rediriger vers les bonnes méthodes.
+* sendQuery(query, content) : qui permet d'envoyer une requête dont le titre est query et qui contiendra l'objet JSON content.
+* sendQueryEmpty(query) : qui permet d'envoyer une requête sans contenu dont le titre est query.
 
 ### Côté Java :
 
@@ -106,33 +102,41 @@ Les contrats sont composés d'une liste d'objets, de la liste des propriétaires
 Le bouton **Launch signature protocol** permet d'initialiser le protocole de signature de contrat (pour le moment Sigma protocol ou AVProtocol).
 
 _A ajouter ultérieurement :_
-* Faire en sorte que l'on puisse ajouter des objets lors de la recherche au contrat de son choix.
+* Faire en sorte que l'on puisse ajouter des objets au contrat de son choix lors de la recherche.
 * Ajouter une génération de PDF pour les contrats.
 
 ## Messages :
+
 Il s'agit là d'une sorte de boite mail en P2P, son fonctionnement est standard et similaire à la plupart des gestionnaires de mail.
 
 ## Favorites :
-Les favoris servent à stocker temporairement une liste d'objets qui nous intéressent. C'est à partir de là que l'on ajoutera des objets au contrat. Les favoris peuvent être affiché sur n'importe quelle page. C'est le seul bouton du menu ayant un fonctionnement différent. Il permet de faire apparaître et disparaître les favoris.
+
+Les favoris servent à stocker temporairement une liste d'objets qui nous intéressent. C'est à partir de cette liste que l'on ajoutera des objets aux contrats. Les favoris peuvent être affichés sur n'importe quelle page. C'est le seul bouton du menu ayant un fonctionnement différent des autres : il permet de faire apparaître et disparaître les favoris.
 
 ## Menu Settings :
+
 Il contient les sous parties suivantes :
 * Bootstrap
 * Profile
 * Logout
 * Turn Off
-### Bootstrap :
-Il s'agit du système permettant d'inviter des amis à utiliser l'application. Nous avons fait le choix de générer un lien du type _mailto_ plutôt que d'envoyer un mail via Java car l'identifiant et le mot de passe de l'utilisateur sont nécessaire, ce qui n'inspire par confiance.
 
-Le mail généré sera composé des différentes adresses IP connues pour pouvoir se connecter au réseau. Sans ça, l'application sera isolée.
+### Bootstrap :
+
+Il s'agit du système permettant d'inviter des amis à utiliser l'application. Nous avons fait le choix de générer un lien du type _mailto_ plutôt que d'envoyer un mail via Java car l'identifiant et le mot de passe de l'utilisateur sont nécessaires.
+
+Le mail généré sera composé des différentes adresses IP connues pour pouvoir se connecter au réseau.
 
 ### Profile :
-Comme son nom l'indique, il s'agit d'afficher son profil personnel et de le modifié si nécessaire. Le formulaire est similaire à celui de registration.
+
+Comme son nom l'indique, il s'agit d'afficher son profil personnel et de le modifier. Le formulaire est similaire à celui de registration.
 
 ### Logout :
+
 Permet de se déconnecter et de se reconnecter avec un autre compte (ou le même).
 
 ### Turn Off :
+
 Arrête complètement l'application.
 
 / ! \ L'application ne semble pas s'arrêter pour le moment, il s'agit sans doute d'un thread qui continu de tourner.
