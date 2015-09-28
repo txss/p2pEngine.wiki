@@ -139,4 +139,4 @@ Permet de se déconnecter et de se reconnecter avec un autre compte (ou le même
 
 Arrête complètement l'application.
 
-/ ! \ L'application ne semble pas s'arrêter pour le moment, il s'agit sans doute d'un thread qui continu de tourner.
+/ ! \ L'application ne semble pas s'arrêter pour le moment, il s'agit sans doute d'un thread qui continue de tourner.
